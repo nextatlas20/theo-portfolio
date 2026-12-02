@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theo Marchetti - Games</title>
+<style>
+  :root {
+    --ink: #1c1b29;
+    --muted: #5b5a6b;
+    --accent: #c2571f;
+    --paper: #fdf7ec;
+    --card: #ffffff;
+    --line: #e6ddc9;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--paper);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 1.5rem; }
+  header.site {
+    border-bottom: 2px solid var(--line);
+    background: var(--card);
+  }
+  header.site .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .brand {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: bold;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+  }
+  nav a { color: var(--ink); text-decoration: none; }
+  nav a:hover, nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; }
+  h1 {
+    font-size: 2.2rem;
+    margin: 1.5rem 0 0.25rem;
+    line-height: 1.15;
+  }
+  .lede { color: var(--muted); margin: 0 0 1.25rem; }
+  ol.games { list-style: none; margin: 0; padding: 0; counter-reset: game; }
+  article.game {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 1rem 1.25rem 1.25rem;
+    margin: 1rem 0;
+  }
+  article.game h2 {
+    margin: 0;
+    font-size: 1.4rem;
+    line-height: 1.2;
+  }
+  .game dl {
+    margin: 0.75rem 0;
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.15rem 1rem;
+    font-size: 0.95rem;
+  }
+  .game dt { color: var(--muted); text-transform: uppercase; font-size: 0.78rem; letter-spacing: 0.06em; align-self: center; }
+  .game dd { margin: 0; }
+  .game p.summary { margin: 0.75rem 0 0; border-top: 1px dashed var(--line); padding-top: 0.75rem; }
+  a { color: var(--accent); }
+  footer.site {
+    border-top: 2px solid var(--line);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <p class="brand">Theo Marchetti</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="games.html" aria-current="page">Games</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <main>
+    <h1>Games</h1>
+    <p class="lede">The games catalogue of Theo Marchetti, listed from newest to oldest.</p>
+
+    <ol class="games">
+
+      <li>
+        <article class="game">
+          <h2>Hollow Harbor</h2>
+          <dl>
+            <dt>Release year</dt>
+            <dd>2025</dd>
+            <dt>Genre</dt>
+            <dd>Narrative puzzle</dd>
+            <dt>Engine</dt>
+            <dd>Godot 4</dd>
+            <dt>Role</dt>
+            <dd>Design, programming, and pixel art</dd>
+          </dl>
+          <p class="summary">A lighthouse keeper uncovers the secrets of a drowned town.</p>
+        </article>
+      </li>
+
+      <li>
+        <article class="game">
+          <h2>Neon Orchard</h2>
+          <dl>
+            <dt>Release year</dt>
+            <dd>2023</dd>
+            <dt>Genre</dt>
+            <dd>Puzzle</dd>
+            <dt>Engine</dt>
+            <dd>Godot 4</dd>
+            <dt>Role</dt>
+            <dd>Design, programming, and UI</dd>
+          </dl>
+          <p class="summary">A vertical farming puzzle game set inside a neon-lit greenhouse.</p>
+        </article>
+      </li>
+
+      <li>
+        <article class="game">
+          <h2>Paper Lanterns</h2>
+          <dl>
+            <dt>Release year</dt>
+            <dd>2023</dd>
+            <dt>Genre</dt>
+            <dd>Cozy management</dd>
+            <dt>Engine</dt>
+            <dd>Godot 3.5</dd>
+            <dt>Role</dt>
+            <dd>Design, programming, and writing</dd>
+          </dl>
+          <p class="summary">Run a floating lantern shop and help spirits find their way home.</p>
+        </article>
+      </li>
+
+      <li>
+        <article class="game">
+          <h2>Static Bloom</h2>
+          <dl>
+            <dt>Release year</dt>
+            <dd>2021</dd>
+            <dt>Genre</dt>
+            <dd>Rhythm platformer</dd>
+            <dt>Engine</dt>
+            <dd>Unity</dd>
+            <dt>Role</dt>
+            <dd>Design, programming, and level design</dd>
+          </dl>
+          <p class="summary">A rhythm platformer about restoring colour to a silent city.</p>
+        </article>
+      </li>
+
+      <li>
+        <article class="game">
+          <h2>Midnight Bakery</h2>
+          <dl>
+            <dt>Release year</dt>
+            <dd>2019</dd>
+            <dt>Genre</dt>
+            <dd>Game jam project</dd>
+            <dt>Engine</dt>
+            <dd>GameMaker Studio 2</dd>
+            <dt>Role</dt>
+            <dd>Design and pixel art</dd>
+          </dl>
+          <p class="summary">A one-screen bakery game made in 48 hours for a game jam.</p>
+        </article>
+      </li>
+
+    </ol>
+  </main>
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Theo Marchetti - Lantern Fox Games</p>
+  </div>
+</footer>
+
+</body>
+</html>

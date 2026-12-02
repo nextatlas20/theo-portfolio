@@ -1,0 +1,85 @@
+{
+  "name": "Theo Marchetti",
+  "headline": "Solo indie game developer and pixel artist",
+  "location": "Turin, Italy",
+  "summary": "Theo Marchetti is a solo indie game developer who builds story-driven games with hand-made pixel art.",
+  "studio": "Lantern Fox Games",
+  "skills": [
+    "GDScript",
+    "Godot 4",
+    "Level Design",
+    "Narrative Design",
+    "Pixel Art",
+    "Sound Design"
+  ],
+  "games": [
+    {
+      "title": "Hollow Harbor",
+      "year": 2025,
+      "genre": "Narrative puzzle",
+      "engine": "Godot 4",
+      "role": "Design, programming, and pixel art",
+      "summary": "A lighthouse keeper uncovers the secrets of a drowned town."
+    },
+    {
+      "title": "Neon Orchard",
+      "year": 2023,
+      "genre": "Puzzle",
+      "engine": "Godot 4",
+      "role": "Design, programming, and UI",
+      "summary": "A vertical farming puzzle game set inside a neon-lit greenhouse."
+    },
+    {
+      "title": "Paper Lanterns",
+      "year": 2023,
+      "genre": "Cozy management",
+      "engine": "Godot 3.5",
+      "role": "Design, programming, and writing",
+      "summary": "Run a floating lantern shop and help spirits find their way home."
+    },
+    {
+      "title": "Static Bloom",
+      "year": 2021,
+      "genre": "Rhythm platformer",
+      "engine": "Unity",
+      "role": "Design, programming, and level design",
+      "summary": "A rhythm platformer about restoring colour to a silent city."
+    },
+    {
+      "title": "Midnight Bakery",
+      "year": 2019,
+      "genre": "Game jam project",
+      "engine": "GameMaker Studio 2",
+      "role": "Design and pixel art",
+      "summary": "A one-screen bakery game made in 48 hours for a game jam."
+    }
+  ],
+  "awards": [
+    {
+      "name": "Golden Pixel Award for Best Narrative",
+      "year": 2025,
+      "game": "Hollow Harbor"
+    },
+    {
+      "name": "Italian Games Week Selection",
+      "year": 2023,
+      "game": "Neon Orchard"
+    },
+    {
+      "name": "Turin Indie Showcase Audience Choice",
+      "year": 2023,
+      "game": "Paper Lanterns"
+    },
+    {
+      "name": "Global Game Jam Finalist",
+      "year": 2019,
+      "game": "Midnight Bakery"
+    }
+  ],
+  "contact": {
+    "email": "theo@lanternfox.games",
+    "itch": "https://lanternfox.itch.io",
+    "github": "https://github.com/theomarchetti",
+    "bluesky": "@theomakes.games"
+  }
+}
